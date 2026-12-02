@@ -36,7 +36,7 @@ Total: **3,128** lines of code across **66** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,801 · **Forks**: 91 · **Open issues**: 25 · **Contributors**: 4
+- **Stars**: 1,802 · **Forks**: 91 · **Open issues**: 25 · **Contributors**: 4
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **3,128** lines of code across **66** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-04 | 0 | 3 | 3 | 1 | 0 | 3 |
-| 360d | 2025-12-06 | 1 | 18 | 3 | 1 | 0 | 42 |
-| last720d | 2024-12-11 | 3 | 46 | 3 | 1 | 0 | 124 |
+| 30d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-05 | 0 | 3 | 3 | 1 | 0 | 3 |
+| 360d | 2025-12-07 | 1 | 18 | 3 | 1 | 0 | 42 |
+| last720d | 2024-12-12 | 3 | 46 | 3 | 1 | 0 | 124 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for RecoverPy lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:02:28Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:27:25Z._
