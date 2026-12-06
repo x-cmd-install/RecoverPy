@@ -14,13 +14,13 @@ x install RecoverPy
 
 ## Code insight
 
-Total: **3,128** lines of code across **66** files in the top 5 languages.
+Total: **3,126** lines of code across **66** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 2,786 | 47 | 758 | 56 |
+| Python | 2,785 | 47 | 758 | 56 |
 | Css | 213 | 0 | 41 | 6 |
-| Toml | 108 | 0 | 7 | 1 |
+| Toml | 107 | 0 | 7 | 1 |
 | Svg | 21 | 0 | 0 | 1 |
 | Markdown | 0 | 127 | 76 | 2 |
 
@@ -32,7 +32,7 @@ Total: **3,128** lines of code across **66** files in the top 5 languages.
 ## Release
 
 - **Latest**: `2.3.0` (2026-02-14)
-- **Last commit**: 2026-07-21
+- **Last commit**: 2026-12-05
 
 ## Popularity
 
@@ -40,18 +40,18 @@ Total: **3,128** lines of code across **66** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 41 · **Merged PRs**: 497 · **Open PRs**: 3 · **Closed issues**: 25 · **Open issues**: 0 · **Commits**: 1450
+- **Releases**: 41 · **Merged PRs**: 498 · **Open PRs**: 1 · **Closed issues**: 25 · **Open issues**: 0 · **Commits**: 1457
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-08 | 0 | 3 | 3 | 1 | 0 | 3 |
-| 360d | 2025-12-10 | 1 | 18 | 3 | 1 | 0 | 42 |
-| last720d | 2024-12-15 | 3 | 44 | 3 | 1 | 0 | 120 |
+| 30d | 2026-11-06 | 0 | 1 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 1 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 0 | 1 | 1 | 0 | 0 | 0 |
+| last180d | 2026-06-09 | 0 | 4 | 1 | 1 | 0 | 0 |
+| 360d | 2025-12-11 | 1 | 19 | 1 | 1 | 0 | 0 |
+| last720d | 2024-12-16 | 3 | 45 | 1 | 1 | 0 | 127 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for RecoverPy lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:48:04Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:10:17Z._
