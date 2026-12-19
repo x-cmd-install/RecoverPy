@@ -32,7 +32,7 @@ Total: **3,126** lines of code across **66** files in the top 5 languages.
 ## Release
 
 - **Latest**: `2.3.0` (2026-02-14)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-18
 
 ## Popularity
 
@@ -40,18 +40,18 @@ Total: **3,126** lines of code across **66** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 41 · **Merged PRs**: 501 · **Open PRs**: 1 · **Closed issues**: 26 · **Open issues**: 0 · **Commits**: 1461
+- **Releases**: 41 · **Merged PRs**: 502 · **Open PRs**: 1 · **Closed issues**: 26 · **Open issues**: 0 · **Commits**: 1463
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 4 | 1 | 1 | 0 | 8 |
-| last60d | 2026-10-19 | 0 | 4 | 1 | 1 | 0 | 8 |
-| 90d | 2026-09-19 | 0 | 4 | 1 | 1 | 0 | 8 |
-| last180d | 2026-06-21 | 0 | 6 | 1 | 2 | 0 | 10 |
-| 360d | 2025-12-23 | 1 | 22 | 1 | 2 | 0 | 50 |
-| last720d | 2024-12-28 | 3 | 45 | 1 | 2 | 0 | 125 |
+| 30d | 2026-11-19 | 0 | 5 | 1 | 1 | 0 | 9 |
+| last60d | 2026-10-20 | 0 | 5 | 1 | 1 | 0 | 9 |
+| 90d | 2026-09-20 | 0 | 5 | 1 | 1 | 0 | 9 |
+| last180d | 2026-06-22 | 0 | 7 | 1 | 2 | 0 | 11 |
+| 360d | 2025-12-24 | 1 | 23 | 1 | 2 | 0 | 51 |
+| last720d | 2024-12-29 | 3 | 46 | 1 | 2 | 0 | 127 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for RecoverPy lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:58:46Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:15:09Z._
