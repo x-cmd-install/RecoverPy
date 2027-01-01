@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-Search disks, partitions and disk images for lost or deleted text, on Linux, Windows and macOS
+Search disks, partitions and disk images for lost or deleted data, on Linux, Windows and macOS
 
 [![x-cmd/install — RecoverPy Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/RecoverPy.svg)](https://x-cmd.com/install/RecoverPy)
 
@@ -14,15 +14,15 @@ x install RecoverPy
 
 ## Code insight
 
-Total: **3,126** lines of code across **66** files in the top 5 languages.
+Total: **24,175** lines of code across **225** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 2,785 | 47 | 758 | 56 |
-| Css | 213 | 0 | 41 | 6 |
-| Toml | 107 | 0 | 7 | 1 |
-| Svg | 21 | 0 | 0 | 1 |
-| Markdown | 0 | 127 | 76 | 2 |
+| Python | 23,483 | 368 | 4,675 | 208 |
+| C | 245 | 8 | 0 | 2 |
+| Sh | 165 | 47 | 24 | 9 |
+| Toml | 137 | 7 | 9 | 1 |
+| PowerShell | 86 | 11 | 11 | 5 |
 
 ## Source
 
@@ -31,8 +31,8 @@ Total: **3,126** lines of code across **66** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `2.3.0` (2026-02-14)
-- **Last commit**: 2026-12-25
+- **Latest**: `3.0.0` (2026-12-31)
+- **Last commit**: 2026-12-31
 
 ## Popularity
 
@@ -40,18 +40,18 @@ Total: **3,126** lines of code across **66** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 41 · **Merged PRs**: 506 · **Open PRs**: 0 · **Closed issues**: 26 · **Open issues**: 0 · **Commits**: 1471
+- **Releases**: 42 · **Merged PRs**: 510 · **Open PRs**: 0 · **Closed issues**: 26 · **Open issues**: 0 · **Commits**: 1636
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 9 | 0 | 1 | 0 | 13 |
-| last60d | 2026-11-01 | 0 | 9 | 0 | 1 | 0 | 13 |
-| 90d | 2026-10-02 | 0 | 9 | 0 | 1 | 0 | 13 |
-| last180d | 2026-07-04 | 0 | 10 | 0 | 2 | 0 | 14 |
-| 360d | 2026-01-05 | 1 | 27 | 0 | 2 | 0 | 54 |
-| last720d | 2025-01-10 | 3 | 46 | 0 | 2 | 0 | 127 |
+| 30d | 2026-12-02 | 1 | 13 | 0 | 1 | 0 | 173 |
+| last60d | 2026-11-02 | 1 | 13 | 0 | 1 | 0 | 173 |
+| 90d | 2026-10-03 | 1 | 13 | 0 | 1 | 0 | 173 |
+| last180d | 2026-07-05 | 1 | 14 | 0 | 2 | 0 | 174 |
+| 360d | 2026-01-06 | 2 | 31 | 0 | 2 | 0 | 214 |
+| last720d | 2025-01-11 | 4 | 50 | 0 | 2 | 0 | 292 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for RecoverPy lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:05:35Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:30:45Z._

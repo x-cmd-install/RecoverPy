@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-Search disks, partitions and disk images for lost or deleted text, on Linux, Windows and macOS
+Search disks, partitions and disk images for lost or deleted data, on Linux, Windows and macOS
 
 [![x-cmd/install — RecoverPy Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/RecoverPy.svg?lang=zh)](https://x-cmd.com/install/RecoverPy)
 
@@ -14,15 +14,15 @@ x install RecoverPy
 
 ## 代码洞察
 
-合计: **3,126** 行代码（覆盖前 5 种语言、共 **66** 个文件）。
+合计: **24,175** 行代码（覆盖前 5 种语言、共 **225** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 2,785 | 47 | 758 | 56 |
-| Css | 213 | 0 | 41 | 6 |
-| Toml | 107 | 0 | 7 | 1 |
-| Svg | 21 | 0 | 0 | 1 |
-| Markdown | 0 | 127 | 76 | 2 |
+| Python | 23,483 | 368 | 4,675 | 208 |
+| C | 245 | 8 | 0 | 2 |
+| Sh | 165 | 47 | 24 | 9 |
+| Toml | 137 | 7 | 9 | 1 |
+| PowerShell | 86 | 11 | 11 | 5 |
 
 ## 源代码
 
@@ -31,8 +31,8 @@ x install RecoverPy
 
 ## 发布
 
-- **最新版本**: `2.3.0` (2026-02-14)
-- **最近提交**: 2026-12-25
+- **最新版本**: `3.0.0` (2026-12-31)
+- **最近提交**: 2026-12-31
 
 ## 流行度
 
@@ -40,18 +40,18 @@ x install RecoverPy
 
 ## 累计统计
 
-- **发布数**: 41 · **已合并 PR**: 506 · **开放 PR**: 0 · **已关闭 issue**: 26 · **开放 issue**: 0 · **提交数**: 1471
+- **发布数**: 42 · **已合并 PR**: 510 · **开放 PR**: 0 · **已关闭 issue**: 26 · **开放 issue**: 0 · **提交数**: 1636
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 9 | 0 | 1 | 0 | 13 |
-| last60d | 2026-11-01 | 0 | 9 | 0 | 1 | 0 | 13 |
-| 90d | 2026-10-02 | 0 | 9 | 0 | 1 | 0 | 13 |
-| last180d | 2026-07-04 | 0 | 10 | 0 | 2 | 0 | 14 |
-| 360d | 2026-01-05 | 1 | 27 | 0 | 2 | 0 | 54 |
-| last720d | 2025-01-10 | 3 | 46 | 0 | 2 | 0 | 127 |
+| 30d | 2026-12-02 | 1 | 13 | 0 | 1 | 0 | 173 |
+| last60d | 2026-11-02 | 1 | 13 | 0 | 1 | 0 | 173 |
+| 90d | 2026-10-03 | 1 | 13 | 0 | 1 | 0 | 173 |
+| last180d | 2026-07-05 | 1 | 14 | 0 | 2 | 0 | 174 |
+| 360d | 2026-01-06 | 2 | 31 | 0 | 2 | 0 | 214 |
+| last720d | 2025-01-11 | 4 | 50 | 0 | 2 | 0 | 292 |
 
 ## 改进这些数据
 
@@ -62,4 +62,4 @@ RecoverPy 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T07:05:35Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T07:30:46Z._
